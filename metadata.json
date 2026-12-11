@@ -1,0 +1,6 @@
+{
+  "name": "Udyamika — Inclusive Hyperlocal Marketplace",
+  "description": "An accessible hyperlocal marketplace, seller hub, and gig delivery network empowering rural women-owned enterprises and differently-abled artisans.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
