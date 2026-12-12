@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/1448860f-ae3c-4afb-8d38-04e0b
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+# Udyamika-Inclusive-Hyperlocal-Marketplace
